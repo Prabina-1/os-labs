@@ -1,9 +1,5 @@
 # Lab 2.1: Libraries, Linking and ELF
 
-**Module:** ST5003CMD Operating Systems, Security, and Networks  
-**Author:** Pravina Kumari Chaudhary  
-**Environment:** Ubuntu 24.04 (WSL), GCC
-
 ## What I did
 
 I wrote a program that prints its process ID, parent process ID and the time. I built it with static linking and with dynamic linking, compared their sizes and looked inside the program file.
