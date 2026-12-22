@@ -1,8 +1,5 @@
 # Lab 3: Investigating Process Lifecycles and OS Interaction
 
-**Module:** ST5003CMD Operating Systems, Security, and Networks  
-**Author:** Pravina Kumari Chaudhary  
-**Environment:** Ubuntu 24.04 (WSL), GCC
 
 ## Objective
 
